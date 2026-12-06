@@ -1,6 +1,6 @@
 import { randomBytes } from "node:crypto";
 import { ROOT_CONTEXT, SpanKind } from "@opentelemetry/api";
-import { SamplingDecision } from "@opentelemetry/sdk-trace-base";
+import { SamplingDecision } from "@opentelemetry/sdk-trace";
 import { afterEach, describe, expect, it } from "vitest";
 import {
   CancelledError,

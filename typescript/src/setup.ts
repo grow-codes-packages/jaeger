@@ -6,7 +6,7 @@ import { credentials as grpcCredentials, Metadata } from "@grpc/grpc-js";
 import { OTLPTraceExporter as OtlpGrpcExporter } from "@opentelemetry/exporter-trace-otlp-grpc";
 import { OTLPTraceExporter as OtlpHttpExporter } from "@opentelemetry/exporter-trace-otlp-proto";
 import { CompressionAlgorithm } from "@opentelemetry/otlp-exporter-base";
-import { ParentBasedSampler, type Sampler, type SpanExporter } from "@opentelemetry/sdk-trace-base";
+import { ParentBasedSampler, type Sampler, type SpanExporter } from "@opentelemetry/sdk-trace";
 import { ConfigError, type EnvMap, type TlsOptions, parseDuration } from "./core/index.js";
 import { JaegerConfig, type JaegerConfigOptions } from "./config.js";
 import { JaegerRemoteSampler, type JaegerRemoteSamplerOptions } from "./sampler.js";
