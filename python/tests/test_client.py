@@ -247,10 +247,12 @@ def test_init_tracing_and_remote_sampler_are_closed_with_the_client() -> None:
     c.close()
     c.close()
     assert handle.is_shut_down and sampler.closed
-    with pytest.raises(sdk.ConfigError):
+    # SPEC 2.4: CANCELLED, never CONFIG, and nothing is started
+    with pytest.raises(sdk.CancelledError, match=r"^jaeger\.init_tracing: client is closed"):
         c.init_tracing(service_name="svc", env=False, set_global=False)
-    with pytest.raises(sdk.ConfigError):
+    with pytest.raises(sdk.CancelledError, match=r"^jaeger\.remote_sampler: client is closed"):
         c.remote_sampler("svc")
+    assert c.resources.closed
 
 
 def test_client_defaults_to_environment(monkeypatch: pytest.MonkeyPatch) -> None:
@@ -302,10 +304,12 @@ async def test_async_client_surface() -> None:
         assert isinstance(c.resources, sdk.ResourceRegistry)
         assert "AsyncJaegerClient" in repr(c)
     assert handle.is_shut_down and sampler.closed
-    with pytest.raises(sdk.ConfigError):
+    # SPEC 2.4: CANCELLED, never CONFIG, and nothing is started
+    with pytest.raises(sdk.CancelledError, match=r"^jaeger\.init_tracing: client is closed"):
         c.init_tracing(service_name="svc", env=False, set_global=False)
-    with pytest.raises(sdk.ConfigError):
+    with pytest.raises(sdk.CancelledError, match=r"^jaeger\.remote_sampler: client is closed"):
         c.remote_sampler("svc")
+    assert c.resources.closed
 
 
 async def test_async_health_root_and_unreachable() -> None:

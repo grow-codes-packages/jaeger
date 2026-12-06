@@ -15,11 +15,9 @@ use std::sync::atomic::{AtomicBool, Ordering};
 use std::sync::{Arc, Mutex, RwLock, Weak};
 use std::time::{Duration, Instant};
 
-use opentelemetry::trace::{
-    Link, SamplingDecision, SamplingResult, SpanKind as OtelSpanKind, TraceContextExt, TraceId,
-};
+use opentelemetry::trace::{Link, SpanKind as OtelSpanKind, TraceContextExt, TraceId};
 use opentelemetry::{Context, KeyValue};
-use opentelemetry_sdk::trace::{Sampler, ShouldSample};
+use opentelemetry_sdk::trace::{Sampler, SamplingDecision, SamplingResult, ShouldSample};
 use serde_json::Value;
 use tokio_util::sync::CancellationToken;
 

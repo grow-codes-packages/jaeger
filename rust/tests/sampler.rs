@@ -8,10 +8,10 @@ use std::time::Duration;
 
 use grow_jaeger as sdk;
 use opentelemetry::trace::{
-    SamplingDecision, SpanContext, SpanId, SpanKind, TraceContextExt, TraceFlags, TraceId,
-    TraceState,
+    SpanContext, SpanId, SpanKind, TraceContextExt, TraceFlags, TraceId, TraceState,
 };
 use opentelemetry::Context;
+use opentelemetry_sdk::trace::SamplingDecision;
 use opentelemetry_sdk::trace::ShouldSample;
 use sdk::core::ErrorCode;
 use sdk::{parse_sampling_strategy, JaegerRemoteSampler, RemoteSamplerOptions, StrategyType};

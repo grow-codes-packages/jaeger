@@ -7,7 +7,7 @@ import {
   TraceIdRatioBasedSampler,
   type Sampler,
   type SamplingResult,
-} from "@opentelemetry/sdk-trace-base";
+} from "@opentelemetry/sdk-trace";
 import { ConfigError, type HttpTransport, ValidationError, redactUrl } from "./core/index.js";
 import { JaegerConfig, type JaegerConfigOptions } from "./config.js";
 import { createJaegerTransport, type QueryInternals } from "./query.js";

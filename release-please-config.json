@@ -52,7 +52,7 @@
       "component": "java",
       "package-name": "codes.grow.packages:jaeger",
       "initial-version": "0.1.0",
-      "extra-files": ["pom.xml"],
+      "extra-files": ["pom.xml", "integration/pom.xml"],
       "skip-snapshot": true
     }
   }
