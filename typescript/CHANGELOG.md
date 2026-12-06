@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.3.0](https://github.com/grow-codes-packages/jaeger/compare/typescript-v0.2.0...typescript-v0.3.0) (2026-12-06)
+
+
+### Features
+
+* sync sdk-kit 0.5.0; closed client init_tracing raises CANCELLED (GRO-1389) ([#20](https://github.com/grow-codes-packages/jaeger/issues/20)) ([1dde46e](https://github.com/grow-codes-packages/jaeger/commit/1dde46eea56e4593cee8f234f68b33e978ffb32b))
+
+
+### Dependencies
+
+* **typescript:** Bump cross-spawn from 7.0.6 to 7.1.2 in /typescript ([#25](https://github.com/grow-codes-packages/jaeger/issues/25)) ([470de36](https://github.com/grow-codes-packages/jaeger/commit/470de366df87782f31c44e25591f348538f49fb5))
+* **typescript:** Bump the typescript group across 1 directory with 5 updates ([#22](https://github.com/grow-codes-packages/jaeger/issues/22)) ([c0c04b1](https://github.com/grow-codes-packages/jaeger/commit/c0c04b1d032a13037e1f7b2d96f295d9ef4a40a6))
+
 ## [0.2.0](https://github.com/grow-codes-packages/jaeger/compare/typescript-v0.1.1...typescript-v0.2.0) (2026-11-20)
 
 

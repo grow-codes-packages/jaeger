@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.3.0](https://github.com/grow-codes-packages/jaeger/compare/java-v0.2.0...java-v0.3.0) (2026-12-06)
+
+
+### Features
+
+* sync sdk-kit 0.5.0; closed client init_tracing raises CANCELLED (GRO-1389) ([#20](https://github.com/grow-codes-packages/jaeger/issues/20)) ([1dde46e](https://github.com/grow-codes-packages/jaeger/commit/1dde46eea56e4593cee8f234f68b33e978ffb32b))
+
+
+### Dependencies
+
+* **java:** Bump org.apache.maven:apache-maven from 3.10.1 to 3.10.2 in /java in the java group across 1 directory ([#24](https://github.com/grow-codes-packages/jaeger/issues/24)) ([3cdcb7e](https://github.com/grow-codes-packages/jaeger/commit/3cdcb7e9468d9b9b27ea7e1c80b84b586f1a306b))
+
 ## [0.2.0](https://github.com/grow-codes-packages/jaeger/compare/java-v0.1.2...java-v0.2.0) (2026-11-20)
 
 
