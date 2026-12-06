@@ -263,9 +263,9 @@ class JaegerClient:
         self, config: TracingConfig | None = None, **kwargs: Any
     ) -> JaegerTracingHandle:
         """Start OpenTelemetry tracing to Jaeger (see :func:`grow_jaeger.init_tracing`). The
-        handle is shut down by :meth:`close`."""
+        handle is shut down by :meth:`close`; :class:`CancelledError` once the client is closed."""
         if self._resources.closed:
-            raise ConfigError("jaeger.init_tracing: client is closed")
+            raise CancelledError("jaeger.init_tracing: client is closed")
         kwargs.setdefault("sampler_config", self.config)
         handle = init_tracing(config, **kwargs)
         self._resources.register(handle)
@@ -281,9 +281,10 @@ class JaegerClient:
         **kwargs: Any,
     ) -> JaegerRemoteSampler:
         """A :class:`JaegerRemoteSampler` with this client's settings (``sampling_url``,
-        timeouts, TLS, proxy, headers, token); closed by :meth:`close`."""
+        timeouts, TLS, proxy, headers, token); closed by :meth:`close`.
+        :class:`CancelledError` once the client is closed."""
         if self._resources.closed:
-            raise ConfigError("jaeger.remote_sampler: client is closed")
+            raise CancelledError("jaeger.remote_sampler: client is closed")
         kwargs.setdefault("http_transport", self._http_transport)
         sampler = JaegerRemoteSampler(
             sampling_url,
@@ -410,7 +411,7 @@ class AsyncJaegerClient:
     ) -> JaegerTracingHandle:
         """See :meth:`JaegerClient.init_tracing`."""
         if self._resources.closed:
-            raise ConfigError("jaeger.init_tracing: client is closed")
+            raise CancelledError("jaeger.init_tracing: client is closed")
         kwargs.setdefault("sampler_config", self.config)
         handle = init_tracing(config, **kwargs)
         self._resources.register(handle)
@@ -427,7 +428,7 @@ class AsyncJaegerClient:
     ) -> JaegerRemoteSampler:
         """See :meth:`JaegerClient.remote_sampler`."""
         if self._resources.closed:
-            raise ConfigError("jaeger.remote_sampler: client is closed")
+            raise CancelledError("jaeger.remote_sampler: client is closed")
         sampler = JaegerRemoteSampler(
             sampling_url,
             service,
