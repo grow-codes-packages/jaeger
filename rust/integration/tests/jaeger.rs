@@ -356,7 +356,7 @@ fn sampled(s: &JaegerRemoteSampler, name: &str) -> bool {
         &[],
     )
     .decision
-        == opentelemetry::trace::SamplingDecision::RecordAndSample
+        == opentelemetry_sdk::trace::SamplingDecision::RecordAndSample
 }
 
 #[tokio::test]
