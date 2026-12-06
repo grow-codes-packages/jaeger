@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/grow-codes-packages/jaeger/compare/go/v0.2.0...go/v0.3.0) (2026-12-06)
+
+
+### Features
+
+* sync sdk-kit 0.5.0; closed client init_tracing raises CANCELLED (GRO-1389) ([#20](https://github.com/grow-codes-packages/jaeger/issues/20)) ([1dde46e](https://github.com/grow-codes-packages/jaeger/commit/1dde46eea56e4593cee8f234f68b33e978ffb32b))
+
 ## [0.2.0](https://github.com/grow-codes-packages/jaeger/compare/go/v0.1.1...go/v0.2.0) (2026-11-20)
 
 
