@@ -48,7 +48,7 @@ BSD-2-Clause, BSD-3-Clause, ISC, Zlib, Unicode-3.0, Unicode-DFS-2016, 0BSD,
 CC0-1.0, MPL-2.0). The full dependency lists and their licences are produced by
 "make license" in each language folder:
 
-  typescript/  npm dependencies        (license-checker-rseidelsohn)
+  typescript/  npm dependencies        (scripts/license-check.mjs)
   rust/        crates.io dependencies  (cargo-deny, rust/deny.toml)
   go/          Go modules              (go-licenses)
   python/      PyPI dependencies       (pip-licenses)
